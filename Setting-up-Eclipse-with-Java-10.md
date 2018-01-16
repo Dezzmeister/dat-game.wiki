@@ -11,7 +11,31 @@ Open cmd and type
 *** 
 `java -version` 
 ***
-If you see something like "java version 10-ea," you're good. If not, you need to "set the PATH variable." (Google it - you will also need the path you copied earlier).
+If you see something like "java version 10-ea," you're good. If not, you need to "set the PATH variable." (Google it - you will also need the path you copied earlier. If you don't need to do this step, keep the copied path anyway because you will need it.)
 ## **Screwing around with Eclipse**
-Open Eclipse, click File, and click Import.
-
+### Git
+#
+Open Eclipse, click **File**, and click **Import**.
+***
+Within the new window that appears, expand **Git** and double-click **Projects from Git**.
+***
+Double click **Clone URI**.
+***
+In the new window, paste **https://github.com/Dezzmeister/dat-game.git** into the **URI** field. Click **Next**.
+***
+Uncheck **master** and click **Next**.
+***
+In the **Directory** field, enter a local directory without spaces. Example: **C:\git\dat-game** is fine, but **C:\Users\Tree Sap\git\dat-game** is not. Click **Next** twice, then click **Finish**.
+#
+### configuring some stuff
+#
+Right click on the project folder, go to **Build Path**, and click **Configure Build Path**. Find the **Libraries** tab and click on **JRE System Library** in **Modulepath**. (If there is no JRE, you will have to click **Modulepath**, **Add Library**, **JRE System Library**, **Next**, and proceed from there.)
+Click **Edit**, **Alternate JRE**, and **Installed JREs**. 
+***
+Click **Add**, then **Next**. In the new window, click **Directory** and navigate to the directory in which you installed the JDK. Click the **jdk-10** folder, and click **Finish** twice.
+***
+You should be back to the project properties window. Find the **Builders** section and uncheck any builders. If you get a warning message, ignore it. Click **Apply and Close**.
+#
+### more configuring
+#
+Navigate to the folder where you
