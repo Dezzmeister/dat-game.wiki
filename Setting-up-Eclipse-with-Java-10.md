@@ -35,7 +35,7 @@ Click **Edit**, **Alternate JRE**, and **Installed JREs**.
 Click **Add**, then **Next**. In the new window, click **Directory** and navigate to the directory in which you installed the JDK. Click the **jdk-10** folder, and click **Finish** twice.
 ***
 You should be back to the project properties window. Find the **Builders** section and uncheck any builders. If you get a warning message, ignore it. Click **Apply and Close**.
-#
-### more configuring
-#
-Navigate to the folder where you
+***
+Navigate to the folder where the project is located. In the project folder, there will be a file titled **build.bat**. Open the file in Notepad and replace the path with the **path of your project's src folder**. If your project was located at **C:\git\dat-game**, you would replace the path with **C:\git\dat-game\src**. Save and close the file.
+# building and running this project
+If you change some code, the project will not reflect your changes until you run **build.bat**, located in the project folder. After you do that, you can run the project in Eclipse. Every time you make a change in the code and you would like to test it, you **MUST** run build.bat before you click **Run** in Eclipse.
