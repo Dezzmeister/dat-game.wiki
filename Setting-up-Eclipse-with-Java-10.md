@@ -11,7 +11,7 @@ Open cmd and type
 *** 
 `java -version` 
 ***
-If you see something like "java version 10-ea," you're good. If not, you need to "set the PATH variable." (Google it - you will also need the path you copied earlier. If you don't need to do this step, keep the copied path anyway because you will need it.)
+If you see something like "java version 10-ea," you're good. If not, you need to "set the PATH variable." (Google it - you will also need the path you copied earlier. Even if you don't need to do this step, keep the copied path because you will need it.)
 ## **Screwing around with Eclipse**
 ### Git
 #
