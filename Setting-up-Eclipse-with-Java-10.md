@@ -8,9 +8,9 @@ Visit the website, click "Accept License Agreement," and download the appropriat
 tar.gz (sha256) 190 MB", **scroll down because these are the wrong files.**
 Download the JDK and install it. **Copy the path you install it to.**
 Open cmd and type
-*** 
+#
 `java -version` 
-***
+#
 If you see something like "java version 10-ea," you're good. If not, you need to "set the PATH variable." (Google it - you will also need the path you copied earlier. Even if you don't need to do this step, keep the copied path because you will need it.)
 ## **Screwing around with Eclipse**
 ### Git
