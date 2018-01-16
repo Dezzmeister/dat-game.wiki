@@ -41,3 +41,5 @@ Navigate to the folder where the project is located. In the project folder, ther
 You should be finished configuring things.
 # building and running this project
 If you change some code, the project will not reflect your changes until you run **build.bat**, located in the project folder. After you do that, you can run the project in Eclipse. Every time you make a change in the code and you would like to test it, you **MUST** run build.bat before you click **Run** in Eclipse. It is also worth noting that building projects with many large files will be much slower with this setup as opposed to using Eclipse's default incremental **Java Builder**. However, it was disabled because Eclipse does not yet support Java 10 Early Access.
+***
+**Eclipse will tell you that you have errors if you try to use new Java 10 features. If everything has been set up correctly, you should be able to build and run your code anyway.**
