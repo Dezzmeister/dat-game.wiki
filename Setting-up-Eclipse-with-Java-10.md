@@ -46,11 +46,11 @@ If you change some code, the project will not reflect your changes until you run
 ***
 If you don't want to have to run the batch file every time you want to test your program, you replace the batch file with:
 ###
-`@echo off`
-`cd C:\java\eclipse-workspace\LinegameEditor2`
-`java -jar prebuild.jar C:\java\eclipse-workspace\LinegameEditor2\src`
-`javac -source 10 -d bin @args.txt`
-`exit`
+`@echo off
+cd C:\java\eclipse-workspace\LinegameEditor2
+java -jar prebuild.jar C:\java\eclipse-workspace\LinegameEditor2\src
+javac -source 10 -d bin @args.txt
+exit`
 ###
 (replace the paths of course), then
 go to Project->Properties->Builders and add a custom builder that calls the batch file. Then you can just click **Run** and your program will build and run.
